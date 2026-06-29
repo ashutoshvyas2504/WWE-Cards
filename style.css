@@ -1,0 +1,95 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0%;
+
+}
+
+body {
+    background-image: url("https://th.bing.com/th/id/R.458d126db0ad250a0a7b2d29ef54b90e?rik=mA6%2frJoIDFnShw&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f04%2fPictures-download-WWE-wallpapers-HD.jpg&ehk=zazn2uk28XVL1hHB4nVwhMfLaYpbl%2b8uqziHgo%2fUE10%3d&risl=&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    position: absolute;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    /*shape k center wise middle m laane k liye*/
+    height: 300px;
+    width: 230px;
+    background: salmon;
+    border: 2px solid aqua;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+#card1:hover {
+    z-index: 10;
+    /* border: 5px solid lime; */
+}
+
+#card1 {
+    z-index: 5;
+
+}
+
+#card2:hover {
+    z-index: 10;
+    /* border: 5px solid lime; */
+}
+
+#card2 {
+    z-index: 4;
+    rotate: -8deg;
+    /*property of transform*/
+    background: blue;
+}
+
+#card3:hover {
+    z-index: 10;
+    /* border: 5px solid lime; */
+}
+
+#card3 {
+    z-index: 3;
+    rotate: -16deg;
+    background: red;
+}
+
+#card4:hover {
+    z-index: 10;
+    /* border: 5px solid lime; */
+}
+
+#card4 {
+    z-index: 2;
+    rotate: -24deg;
+    background: yellow;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
